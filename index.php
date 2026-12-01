@@ -1,9 +1,13 @@
 <?php
 require_once __DIR__ . '/includes/init.php';
 
+exigir_login();
+
 $produtos = $pdo->query('Select * From produtos ORDER BY nome')->fetchall();
-require_once __DIR__ . '/includes/header.php';
+
 $titulo = 'Produtos';
+
+require_once __DIR__ . '/includes/header.php';
 ?>
 
 <h2>Essa é a página inicial</h2>

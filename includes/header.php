@@ -30,4 +30,3 @@
     <?php if (!empty($erro)): ?>
         <p class="aviso erro"><?= e($erro) ?></p>
     <?php endif; ?>
-      <main>
